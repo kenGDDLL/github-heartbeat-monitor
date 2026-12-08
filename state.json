@@ -2,39 +2,39 @@
   "devices": {
     "DC": {
       "label": "TG DC",
-      "lastSeenIso": "2026-12-08T14:36:27Z",
+      "lastSeenIso": "2026-12-08T18:26:14Z",
       "lastKnownStatus": "up"
     },
     "ISI": {
       "label": "TG ISI",
-      "lastSeenIso": "2026-12-08T14:36:33Z",
+      "lastSeenIso": "2026-12-08T18:26:20Z",
       "lastKnownStatus": "up"
     },
     "OPS": {
       "label": "TG OPS",
-      "lastSeenIso": "2026-12-08T14:36:20Z",
+      "lastSeenIso": "2026-12-08T18:26:27Z",
       "lastKnownStatus": "up"
     },
     "NET": {
       "label": "TG NET",
-      "lastSeenIso": "2026-12-08T14:36:17Z",
+      "lastSeenIso": "2026-12-08T18:26:33Z",
       "lastKnownStatus": "up"
     },
     "Master": {
       "label": "TG Master",
-      "lastSeenIso": "2026-12-08T14:36:26Z",
+      "lastSeenIso": "2026-12-08T18:26:27Z",
       "lastKnownStatus": "up"
     },
     "RPS": {
       "label": "TG RPS",
-      "lastSeenIso": "2026-12-08T14:36:20Z",
+      "lastSeenIso": "2026-12-08T18:26:19Z",
       "lastKnownStatus": "up"
     }
   },
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
-  "lastUpdateId": 199971527,
-  "lastPollIso": "2026-12-08T18:30:36Z",
-  "lastPollOk": false,
-  "lastPollNote": "Poll failed: <urlopen error [Errno 104] Connection reset by peer>"
+  "lastUpdateId": 199971533,
+  "lastPollIso": "2026-12-08T18:45:32Z",
+  "lastPollOk": true,
+  "lastPollNote": "Processed new heartbeat(s)."
 }
