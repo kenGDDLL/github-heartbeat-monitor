@@ -2,39 +2,39 @@
   "devices": {
     "DC": {
       "label": "TG DC",
-      "lastSeenIso": "2026-12-14T12:26:26Z",
+      "lastSeenIso": "2026-12-14T16:16:25Z",
       "lastKnownStatus": "up"
     },
     "ISI": {
       "label": "TG ISI",
-      "lastSeenIso": "2026-12-14T12:26:22Z",
+      "lastSeenIso": "2026-12-14T16:16:17Z",
       "lastKnownStatus": "up"
     },
     "OPS": {
       "label": "TG OPS",
-      "lastSeenIso": "2026-12-14T12:26:26Z",
+      "lastSeenIso": "2026-12-14T16:16:28Z",
       "lastKnownStatus": "up"
     },
     "NET": {
       "label": "TG NET",
-      "lastSeenIso": "2026-12-14T12:26:21Z",
+      "lastSeenIso": "2026-12-14T16:16:18Z",
       "lastKnownStatus": "up"
     },
     "Master": {
       "label": "TG Master",
-      "lastSeenIso": "2026-12-14T12:26:18Z",
+      "lastSeenIso": "2026-12-14T16:16:25Z",
       "lastKnownStatus": "up"
     },
     "RPS": {
       "label": "TG RPS",
-      "lastSeenIso": "2026-12-14T12:26:19Z",
+      "lastSeenIso": "2026-12-14T16:16:13Z",
       "lastKnownStatus": "up"
     }
   },
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
-  "lastUpdateId": 199971748,
-  "lastPollIso": "2026-12-14T16:15:28Z",
+  "lastUpdateId": 199971754,
+  "lastPollIso": "2026-12-14T16:30:37Z",
   "lastPollOk": true,
-  "lastPollNote": "No new heartbeats this cycle."
+  "lastPollNote": "Processed new heartbeat(s)."
 }
