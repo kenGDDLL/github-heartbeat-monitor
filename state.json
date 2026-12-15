@@ -34,7 +34,7 @@
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
   "lastUpdateId": 199971790,
-  "lastPollIso": "2026-12-15T16:45:27Z",
-  "lastPollOk": true,
-  "lastPollNote": "No new heartbeats this cycle."
+  "lastPollIso": "2026-12-15T17:00:50Z",
+  "lastPollOk": false,
+  "lastPollNote": "Poll failed: <urlopen error [Errno 104] Connection reset by peer>"
 }
