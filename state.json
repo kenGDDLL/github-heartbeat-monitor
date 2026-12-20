@@ -34,7 +34,7 @@
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
   "lastUpdateId": 199971958,
-  "lastPollIso": "2026-12-20T05:01:00Z",
+  "lastPollIso": "2026-12-20T05:15:50Z",
   "lastPollOk": true,
   "lastPollNote": "No new heartbeats this cycle."
 }
