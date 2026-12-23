@@ -34,7 +34,7 @@
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
   "lastUpdateId": 199972084,
-  "lastPollIso": "2026-12-23T12:45:35Z",
-  "lastPollOk": true,
-  "lastPollNote": "No new heartbeats this cycle."
+  "lastPollIso": "2026-12-23T13:00:57Z",
+  "lastPollOk": false,
+  "lastPollNote": "Poll failed: <urlopen error [Errno 101] Network is unreachable>"
 }
