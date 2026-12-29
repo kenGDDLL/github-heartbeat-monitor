@@ -13,7 +13,7 @@
     "OPS": {
       "label": "TG OPS",
       "lastSeenIso": "2026-12-29T10:00:24Z",
-      "lastKnownStatus": "up"
+      "lastKnownStatus": "down"
     },
     "NET": {
       "label": "TG NET",
@@ -34,7 +34,7 @@
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
   "lastUpdateId": 199972324,
-  "lastPollIso": "2026-12-29T14:15:36Z",
+  "lastPollIso": "2026-12-29T14:31:05Z",
   "lastPollOk": true,
   "lastPollNote": "No new heartbeats this cycle."
 }
