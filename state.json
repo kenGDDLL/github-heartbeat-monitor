@@ -2,7 +2,7 @@
   "devices": {
     "DC": {
       "label": "TG DC",
-      "lastSeenIso": "2026-12-30T20:39:31Z",
+      "lastSeenIso": "2026-12-30T20:46:05Z",
       "lastKnownStatus": "up"
     },
     "ISI": {
@@ -33,8 +33,8 @@
   },
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
-  "lastUpdateId": 199972381,
-  "lastPollIso": "2026-12-30T20:45:34Z",
+  "lastUpdateId": 199972382,
+  "lastPollIso": "2026-12-30T21:00:54Z",
   "lastPollOk": true,
   "lastPollNote": "Processed new heartbeat(s)."
 }
