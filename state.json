@@ -12,29 +12,29 @@
     },
     "OPS": {
       "label": "TG OPS",
-      "lastSeenIso": "2026-12-30T16:40:21Z",
+      "lastSeenIso": "2026-12-30T20:30:23Z",
       "lastKnownStatus": "up"
     },
     "NET": {
       "label": "TG NET",
-      "lastSeenIso": "2026-12-30T16:40:28Z",
+      "lastSeenIso": "2026-12-30T20:30:30Z",
       "lastKnownStatus": "up"
     },
     "Master": {
       "label": "TG Master",
-      "lastSeenIso": "2026-12-30T16:40:20Z",
+      "lastSeenIso": "2026-12-30T20:30:22Z",
       "lastKnownStatus": "up"
     },
     "RPS": {
       "label": "TG RPS",
-      "lastSeenIso": "2026-12-30T16:40:25Z",
+      "lastSeenIso": "2026-12-30T20:30:30Z",
       "lastKnownStatus": "up"
     }
   },
   "heartbeatIntervalMinutes": 240,
   "thresholdMinutes": 270,
-  "lastUpdateId": 199972366,
-  "lastPollIso": "2026-12-30T20:15:35Z",
+  "lastUpdateId": 199972370,
+  "lastPollIso": "2026-12-30T20:30:45Z",
   "lastPollOk": true,
-  "lastPollNote": "No new heartbeats this cycle."
+  "lastPollNote": "Processed new heartbeat(s)."
 }
